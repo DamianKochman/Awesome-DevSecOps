@@ -10,3 +10,11 @@
 7. Git Flow vs Github Flow - [link](https://www.geeksforgeeks.org/git/git-flow-vs-github-flow/)
 8. Git Pro book - [link](https://git-scm.com/book/pl/v2)
 9. Notatki z kluczowymi informacji do systemu GIT - [link](https://github.com/bogdanpolak/nauka-gita)
+
+### Exercies
+1. Learn Git Branching - [link](https://learngitbranching.js.org/)
+2. Conflinct practice - [link](https://github.com/githubtraining/conflict-practice)
+3. Git warsztaty - [link](https://www.gitwarsztaty.pl/cwiczenia)
+
+### Interview questions
+1. Git pytania rekrutacyjne 2024 - [link](https://mockit.pl/blog/pytania-rekrutacyjne-git)
